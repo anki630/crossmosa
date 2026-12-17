@@ -15,6 +15,7 @@
 
 1. 下載[最新正式版](https://github.com/anki630/crossmosa/releases/latest)的 `update.bin`，X3、X4 都能用。
 2. 把 `update.bin` 放進 SD 卡最外層，檔名不要改。瀏覽器重複下載時會存成 `update (1).bin`，那樣不行。
+   - 沒有讀卡機的話，看下面的[「沒有讀卡機」](#no-card-reader)。
 3. SD 卡插回機器。關機後，按住下面兩顆鍵開機，看到載入畫面就放手：
    - **X3**：左側的上一頁鍵＋電源鍵
    - **X4**：右側上面那顆鍵＋電源鍵。沒有反應的話，接上 USB 電源再試一次。
@@ -31,6 +32,23 @@
 
 - X4 的硬體不支援時鐘和傾斜翻頁。
 - [救援步驟](rescue.md)目前只適用 X3。
+
+<a id="no-card-reader"></a>
+<details>
+<summary>沒有讀卡機：用原廠的熱點傳檔放 update.bin</summary>
+
+原廠韌體的傳書功能會開一個網頁，能把檔案直接存進 SD 卡，不用把卡拿出來。
+
+目前只在陸版 X3（原廠 V5.6.33）上測過。原廠 V6 以後還沒測過，可能不讓你刷，見[刷不進去怎麼辦](flash-troubleshooting.md)。
+
+1. 先在電腦上下載好 `update.bin`。電腦連上機器的熱點後，會暫時沒有網路。
+2. 在原廠選單打開傳書功能，選開熱點的選項。原廠介面是簡體中文。
+3. 電腦連上機器的熱點，用瀏覽器打開畫面上的網址。
+4. 在最外層（路徑顯示 `/`）上傳 `update.bin`。確認清單上有它，檔名沒變。
+5. 從選單退出傳書功能。關機後，按住左側的上一頁鍵＋電源鍵開機，看到載入畫面就放手，等它刷完、自己重新開機，約五分鐘。
+6. 刷完一樣不用讀卡機：在 CrossMosa 的「檔案傳輸」用瀏覽器刪掉 `update.bin`。字型也能在同一個網頁上傳。
+
+</details>
 
 <details>
 <summary>其他刷法：機器接得上電腦的話</summary>
@@ -117,6 +135,7 @@ Install CrossMosa on your X3 or X4. It takes three steps and about ten minutes w
 
 1. Download `update.bin` from the [latest release](https://github.com/anki630/crossmosa/releases/latest); it works on both the X3 and X4.
 2. Put `update.bin` in the root of the SD card. Do not rename it. A browser may save a repeated download as `update (1).bin`, which will not work.
+   - If you have no card reader, see ["No card reader"](#no-card-reader-english) below.
 3. Put the SD card back in the device. Turn the device off, then hold the following two keys while turning it on. Release them when the loading screen appears:
    - **X3:** the previous-page key on the left edge + power button
    - **X4:** the upper key on the right edge + power button. If nothing happens, connect USB power and try again.
@@ -134,6 +153,23 @@ This method does not require connecting the device to a computer. It also works 
 
 - X4 hardware does not support the clock or tilt page turning.
 - The [rescue procedure](rescue.md#screen-stopped-updating-rescue-english) currently applies only to the X3.
+
+<a id="no-card-reader-english"></a>
+<details>
+<summary>No card reader: upload update.bin through the stock firmware's hotspot</summary>
+
+The stock firmware's book transfer feature opens a web page that saves files straight to the SD card, so you do not need to take the card out.
+
+This has only been tested on a mainland China X3 with stock V5.6.33. Stock V6 and later are untested and may refuse to flash; see [Flash troubleshooting](flash-troubleshooting.md#flash-troubleshooting-english).
+
+1. Download `update.bin` to your computer first. While your computer is connected to the device's hotspot, it has no internet access.
+2. In the stock menu, open the book transfer feature and choose the hotspot option. The stock interface is in Simplified Chinese.
+3. Connect your computer to the device's hotspot, then open the address shown on the screen in a browser.
+4. Upload `update.bin` in the root folder (the path shows `/`). Check that it appears in the list with its name unchanged.
+5. Exit book transfer from the menu. Turn the device off, then hold the previous-page key on the left edge + power button while turning it on. Release them when the loading screen appears, and wait about five minutes for it to finish and restart by itself.
+6. You do not need a card reader afterward either: delete `update.bin` from a browser in CrossMosa's file transfer. You can upload fonts from the web page too; see [Web server](webserver.md).
+
+</details>
 
 <details>
 <summary>Other methods: if the device can connect to a computer</summary>
