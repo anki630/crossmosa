@@ -15,7 +15,7 @@
 
 1. 下載[最新正式版](https://github.com/anki630/crossmosa/releases/latest)的 `update.bin`，X3、X4 都能用。
 2. 把 `update.bin` 放進 SD 卡最外層，檔名不要改。瀏覽器重複下載時會存成 `update (1).bin`，那樣不行。
-   - 沒有讀卡機的話，看下面的[「沒有讀卡機」](#no-card-reader)。
+   - X3 沒有讀卡機的話，看下面的[「沒有讀卡機」](#no-card-reader)。
 3. SD 卡插回機器。關機後，按住下面兩顆鍵開機，看到載入畫面就放手：
    - **X3**：左側的上一頁鍵＋電源鍵
    - **X4**：右側上面那顆鍵＋電源鍵。沒有反應的話，接上 USB 電源再試一次。
@@ -35,7 +35,7 @@
 
 <a id="no-card-reader"></a>
 <details>
-<summary>沒有讀卡機：用原廠的熱點傳檔放 update.bin</summary>
+<summary>沒有讀卡機（X3）：用原廠的熱點傳檔放 update.bin</summary>
 
 原廠韌體的傳書功能會開一個網頁，能把檔案直接存進 SD 卡，不用把卡拿出來。
 
@@ -135,7 +135,7 @@ Install CrossMosa on your X3 or X4. It takes three steps and about ten minutes w
 
 1. Download `update.bin` from the [latest release](https://github.com/anki630/crossmosa/releases/latest); it works on both the X3 and X4.
 2. Put `update.bin` in the root of the SD card. Do not rename it. A browser may save a repeated download as `update (1).bin`, which will not work.
-   - If you have no card reader, see ["No card reader"](#no-card-reader-english) below.
+   - If you have an X3 and no card reader, see ["No card reader"](#no-card-reader-english) below.
 3. Put the SD card back in the device. Turn the device off, then hold the following two keys while turning it on. Release them when the loading screen appears:
    - **X3:** the previous-page key on the left edge + power button
    - **X4:** the upper key on the right edge + power button. If nothing happens, connect USB power and try again.
@@ -156,7 +156,7 @@ This method does not require connecting the device to a computer. It also works 
 
 <a id="no-card-reader-english"></a>
 <details>
-<summary>No card reader: upload update.bin through the stock firmware's hotspot</summary>
+<summary>No card reader (X3): upload update.bin through the stock firmware's hotspot</summary>
 
 The stock firmware's book transfer feature opens a web page that saves files straight to the SD card, so you do not need to take the card out.
 
